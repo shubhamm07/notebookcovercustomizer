@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+<svg  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:cc="http://creativecommons.org/ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" width="253" height="197">
+  	<path id="green-leaves" d="M 121.48 195.78 L 126.6 139.92 C 126.6 139.92 29.847 134.2 -0 53.61 C 100.28 6.92 132.07 126.81 132.07 126.81 C 132.07 126.81 154.6 -2.94 252.24 0.05 C 258.64 127.97 138.11 139.49 138.11 139.49 L 142.8 196.21 L 121.48 195.78 Z" style="fill:#005233;" />
+			<path id="white-bit" d="M 131.9 137.3695 L 126.88 131.6595 L 78.36 101.2095 L 132.07 138.6995 L 195.27 69.8795 L 135.94 130.9695 L 131.9 137.3695 L 131.9 137.3695 Z" style="fill:#FEFEFE;" />
+  <metadata>
+    <rdf:RDF>
+      <cc:Work>
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+            rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+        <cc:license
+            rdf:resource="http://creativecommons.org/licenses/publicdomain/"/>
+        <dc:publisher>
+          <cc:Agent
+              rdf:about="http://openclipart.org/">
+            <dc:title
+              >Openclipart</dc:title>
+          </cc:Agent>
+        </dc:publisher>
+      </cc:Work>
+      <cc:License
+          rdf:about="http://creativecommons.org/licenses/publicdomain/">
+        <cc:permits
+            rdf:resource="http://creativecommons.org/ns#Reproduction"/>
+        <cc:permits
+            rdf:resource="http://creativecommons.org/ns#Distribution"/>
+        <cc:permits
+            rdf:resource="http://creativecommons.org/ns#DerivativeWorks"/>
+      </cc:License>
+    </rdf:RDF>
+  </metadata>
+</svg>
