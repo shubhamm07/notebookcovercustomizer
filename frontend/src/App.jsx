@@ -142,7 +142,10 @@ function App() {
 
   const handleDownloadSVG = () => {
     // Inject metadata into SVG before downloading
-    const metadataStr = `<metadata id="notebook-designer-data">${JSON.stringify(formData)}</metadata>`;
+    // We use encodeURIComponent to ensure raw XML strings (like <?xml ?>) inside the formData
+    // do not break the final SVG's XML parser.
+    const encodedData = encodeURIComponent(JSON.stringify(formData));
+    const metadataStr = `<metadata id="notebook-designer-data">${encodedData}</metadata>`;
     let finalSvgContent = svgContent;
     finalSvgContent = finalSvgContent.replace(/(<svg[^>]*>)/i, '$1\n' + metadataStr + '\n');
     
@@ -173,7 +176,12 @@ function App() {
       const match = content.match(/<metadata id="notebook-designer-data">([\s\S]*?)<\/metadata>/);
       if (match && match[1]) {
         try {
-          const parsedData = JSON.parse(match[1]);
+          let dataStr = match[1].trim();
+          // Check if it's URI encoded (encoded JSON starts with %7B for '{')
+          if (dataStr.startsWith('%7B')) {
+            dataStr = decodeURIComponent(dataStr);
+          }
+          const parsedData = JSON.parse(dataStr);
           setFormData(parsedData);
         } catch (err) {
           alert("Failed to parse project file. The file might be corrupted.");
